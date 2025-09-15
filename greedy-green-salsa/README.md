@@ -1,11 +1,37 @@
-# Sample Snack app
+# React Native Assignment (Expo Snack)
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+## Live Demo
+- [Run on Snack](https://snack.expo.dev/@nktyrer/greedy-green-salsa)
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+# What I replicated
+- Recreated the exact UI/interaction flow shown in the provided video.
+- Implemented grid/list of items, outfits, and collections.
+- Added filter chips with active/inactive states.
+- Save button functionality (toggle state).
+- Smooth animations on press and transitions.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 🛠️ Component Structure & State Management
+- **App.js** → Root navigator (Tabs: Items, Outfits, Collections, Saved).
+- **components/**
+  - `ItemCard.js` → Single clothing item card with save option.
+  - `OutfitCard.js` → Outfit preview carousel with multiple images.
+  - `CollectionCard.js` → Collection card with cover image & save.
+  - `FilterChips.js` → Horizontal chip filter selector.
+- **screens/**
+  - `ItemsScreen.js` → List of items with filters.
+  - `OutfitsScreen.js` → Outfit cards in scrollable list.
+  - `CollectionsScreen.js` → Collection grid.
+  - `SavedScreen.js` → All saved items/outfits/collections.
+- **State Management** → Local state using `useState`, lifted up at screen level. No backend.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 📋 Assumptions & Limitations
+- Mocked data (no backend).
+- No authentication flow.
+- Limited dataset for demo (items, outfits, collections).
+- Animations optimized for Snack web, might differ on mobile.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 🎬 Animations & Interactions
+- Pressable card scale animation.
+- Smooth save button highlight toggle.
+- Horizontal scrolling chips.
+- Grid/list layout animations.
